@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backroom</title>
+<meta name="theme-color" content="#d94f28">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="claude:search" content="Version 6 of a clickable mobile app prototype for Backroom, one app for online marketplace sellers (Amazon, Walmart, Shopify, TikTok Shop, Etsy, eBay). Five tabs: Threads (live issues, questions, guides, news and polls, with the seller's own stores on top), Feed (storefronts posting launches, offers, wholesale and behind the scenes under their real brand), Services (manufacturers, freight forwarders, prep and storage, inspection, photos and ads, experts, finance, software, freelancers, with per-kind quote requests), Messages (chats plus communities by country, city, marketplace and topic, with online and in-person events). The storefront is public; the person behind it stays a verified alias. Coral and sand colour scheme, light and dark. Providers have their own side. Sample data only. Phone frame with a screen list on desktop, full screen on a phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="desk">
+ <aside class="map" aria-label="All screens">
+  <div class="maphead"><span class="mk" aria-hidden="true"></span><div><b>Backroom</b><small>App prototype, version 6</small></div></div>
+  <div class="side" id="side" role="group" aria-label="Which side to view"></div>
+  <div id="map"></div>
+ </aside>
+ <main class="stage">
+  <div class="phone" id="phone">
+   <div class="status" aria-hidden="true"><b>9:41</b><span class="sb"><i></i><i></i><i></i><i></i><em></em></span></div>
+   <div class="testbar" id="testbar" hidden></div>
+   <div class="view" id="view"><div class="pad"><h1>Backroom</h1><p>Loading Backroom.</p></div></div>
+   <nav class="tabs" id="tabs" aria-label="Main" hidden></nav>
+   <div class="sheetlayer" id="sheet"></div>
+   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+ </main>
+ <aside class="brand" aria-label="Test it and design rules">
+  <h2>One app for every online seller</h2>
+  <ul class="how">
+   <li><b>Threads</b> Opens here. Your stores on top, what is live now, then issues, questions, guides, news and polls. Report a problem and see who else has it.</li>
+   <li><b>Feed</b> Storefronts under their real brand: launches, offers, wholesale, behind the scenes. Follow a store, message it as your store.</li>
+   <li><b>Services</b> Manufacturers, freight, prep and storage, inspection, photos, experts, finance, software, freelancers. Each kind asks the right questions before quotes come in.</li>
+   <li><b>Messages</b> Chats, and communities by country, city, marketplace and topic. Each runs online sessions and meetups; linked communities share them.</li>
+   <li><b>You</b> A verified alias with fixes confirmed and sellers helped, and the stores you have added. The brand is public, the person is not, and nothing links the two.</li>
+   <li><b>Search</b> Stores by category, services by kind, threads, communities and events.</li>
+  </ul>
+  <h3>Kept from the nine-tester review</h3>
+  <ul class="how v4">
+   <li>Stories and the photo feed are gone. The store comes first, as a fixed block with a number on every row.</li>
+   <li>Confirm before anything that cannot be undone, and Undo on what can.</li>
+   <li>The saved appeal plan stays on the case.</li>
+   <li>Marketplace defaults follow the store you connected. Category and size can be corrected.</li>
+   <li>Suppliers quote with terms, validity, tiers and a sample price, and can edit or withdraw. Matching is by product.</li>
+   <li>Block a seller. Time zones named. Plainer words throughout.</li>
+  </ul>
+  <h3>Test it with a seller</h3>
+  <p>Three tasks. The app counts seconds and taps.</p>
+  <button class="btn pri full" data-act="teststart">Start the test</button>
+  <button class="btn ln full" data-act="results">See results</button>
+ </aside>
+</div>
+<script src="icons.js"></script>
+<script src="art.js"></script>
+<script src="data.js"></script>
+<script src="config.js"></script>
+<script src="live.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

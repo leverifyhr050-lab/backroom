@@ -1,0 +1,8 @@
+{
+  "appId": "app.backroom.mobile",
+  "appName": "Backroom",
+  "webDir": "www",
+  "backgroundColor": "#d94f28",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}

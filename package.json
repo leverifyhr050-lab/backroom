@@ -1,0 +1,18 @@
+{
+  "name": "backroom",
+  "version": "0.3.0",
+  "private": true,
+  "description": "One app for everyone who sells online. API, web app and phone app.",
+  "scripts": {
+    "setup": "cd server && npm install",
+    "start": "cd server && npm start",
+    "demo": "cd server && BR_DEV=1 BR_MANUAL_STORES=on BR_SAMPLE=on npm start",
+    "test": "npm run test:api && npm run test:web",
+    "test:api": "cd server && npm test",
+    "test:web": "node --no-warnings --test test/web.test.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  },
+  "engines": { "node": ">=22.13" }
+}

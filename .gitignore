@@ -1,0 +1,10 @@
+node_modules/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.env
+mobile/android/app/build/
+mobile/android/.gradle/
+mobile/ios/App/Pods/
+mobile/www/
+test-results/
